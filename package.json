@@ -1,0 +1,14 @@
+{
+  "name": "docs",
+  "private": true,
+  "scripts": {
+    "dev": "undocs dev",
+    "build": "undocs build"
+  },
+  "devDependencies": {
+    "undocs": "latest"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2"
+  }
+}
